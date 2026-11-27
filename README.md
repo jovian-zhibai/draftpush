@@ -140,4 +140,4 @@ draftpush/
 
 ## License
 
-MIT
+[MIT](LICENSE)
